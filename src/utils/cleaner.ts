@@ -19,9 +19,10 @@ export const cleanerVacancies = (vacancies: RawVacancy[]): Vacancy[] => {
                 id: vacancy.id,
                 title: escapeMarkdown(vacancy.title.trim()),
                 description: escapeMarkdown(truncatedDescription),
+                company: escapeMarkdown((vacancy.company || 'не указана').trim()),
+                salary: escapeMarkdown((vacancy.salary || 'не указана').trim()),
                 location: escapeMarkdown((vacancy.location || 'не указана').trim()) as Location,
                 contact: escapeMarkdown((vacancy.contact || '').trim()),
-                salary: escapeMarkdown((vacancy.salary || 'не указана').trim()),
                 source: escapeMarkdown(vacancy.source || 'LinkedIn').trim(), 
                 url: (vacancy.url || FALLBACK_URL).trim(), 
             };

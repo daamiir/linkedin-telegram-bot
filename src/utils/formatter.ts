@@ -6,6 +6,7 @@ export const formatVacancyPost = (vacancy: Vacancy): string =>
         `💼 *${vacancy.title}*\n`,
         `📝 *Описание:*`,
         `${vacancy.description}\n`,
+        `🏢 *Компания:* ${vacancy.company}`,
         `💰 *Зарплата:* ${vacancy.salary}`,
         `📍 *Локация:* ${vacancy.location}`,
         `📞 *Контакт:* ${vacancy.contact}`,
